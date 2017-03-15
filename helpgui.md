@@ -21,7 +21,7 @@ To compile HelpGUI:
 1. Download and install JDK
 
 
-2. Set up Helpinator options for JDK just like in case of  [JavaHelp](javahelp.md "JavaHelp")
+2. Set up Helpinator options for JDK just like in case of  [JavaHelp](JavaHelp "JavaHelp")
 
 
 

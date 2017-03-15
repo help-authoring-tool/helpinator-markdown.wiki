@@ -12,6 +12,6 @@ Helpinator localization capabilities stand on three whales:
 
 
 
-[Multiple languages](multiplelanguages.md "Multiple languages")  in one project file
-[Language strings](languagestrings.md "Language strings")  that allow to translate templates
-[XML Import/Export](xmlimportexport0.md "XML Import/Export")
+[Multiple languages](Multiple languages "Multiple languages")  in one project file
+[Language strings](Language strings "Language strings")  that allow to translate templates
+[XML Import/Export](XML ImportExport "XML Import/Export")

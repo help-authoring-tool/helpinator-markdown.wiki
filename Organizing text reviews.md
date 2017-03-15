@@ -11,4 +11,4 @@ With Helpinator you have two ways to do it:
 
 
 "Notes" tab in the topic editor allows you to write any topic-related text there.
-"COMMENT" [ conditional compilation](conditionalcompilation.md " conditional compilation")
+"COMMENT" [ conditional compilation](Conditional compilation " conditional compilation")

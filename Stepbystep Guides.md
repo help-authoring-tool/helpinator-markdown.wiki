@@ -6,7 +6,7 @@ Step-by-step guides allow you to document procedures that users have to follow t
 
 Title
 Descriptive text about actions to perform on this step
-Image from project's Image Library. You can use plain images/screenshots, but it's better to  [annotate them](imageeditor.md "annotate them") . If your guide uses lots of similar images with different annotations - then you might want to use  [cloned images](clonedimages.md "cloned images")  for steps.
+Image from project's Image Library. You can use plain images/screenshots, but it's better to  [annotate them](Image Editor "annotate them") . If your guide uses lots of similar images with different annotations - then you might want to use  [cloned images](Cloned Images "cloned images")  for steps.
 
 
 

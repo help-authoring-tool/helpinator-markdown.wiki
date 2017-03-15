@@ -71,4 +71,4 @@ Add Image from file opens up separate dialog:
 
 
 
-"Cloned" images are explained in detail in this topic:  ["Cloned Images"](clonedimages.md ""Cloned Images"")
+"Cloned" images are explained in detail in this topic:  ["Cloned Images"](Cloned Images ""Cloned Images"")
