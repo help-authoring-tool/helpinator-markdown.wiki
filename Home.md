@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Table of Contents
 
 
@@ -109,3 +110,7 @@
   * [Sample FAQ](Sample FAQ "Sample FAQ")
 * [Quiz Answers](Quiz Answers "Quiz Answers")
 * [Glossary](glossary.md "Glossary")
+=======
+Welcome to the helpinator-markdown wiki!
+[Test link](about)
+>>>>>>> origin/master
