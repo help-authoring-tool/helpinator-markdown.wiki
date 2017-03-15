@@ -7,7 +7,7 @@
 * [Tutorial](Tutorial "Tutorial")
 * [Support](Support "Support")
 * [Order](Order "Order")
-* [How to...](How to "How to...")
+* [How to...](How%20to "How to...")
   * [Start a new project](Start a new project "Start a new project")
   * [Import existing documentation](Import existing documentation "Import existing documentation")
   * [Capture screenshots](Capture screenshots "Capture screenshots")
