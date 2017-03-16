@@ -8,7 +8,7 @@ Click "New project" on the toolbar on in the welcome screen
 
 2\. Adjust General Settings
 
-![newproject1.png] (images/newproject1.png)
+![newproject1.png] (images/newproject1.png "newproject1.png")
 
 At this step you can select project default language and additional languages. You can also select storage mode and path to save your new project to.
 
