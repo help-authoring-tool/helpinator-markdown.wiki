@@ -2,6 +2,8 @@
 
 1\. Click "New project"
 
+![](images/newproject0.png)
+
 ![newproject0.png] (images/newproject0.png)
 
 **Click** "New project" on the toolbar on in the welcome screen
