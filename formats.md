@@ -1,3 +1,5 @@
+# Formats
+
 Helpinator supports the following output formats:
 
 

@@ -1,3 +1,5 @@
+## Shape Styles
+
 Shape styles allow you to define common settings for different shapes that you can add in the  [image editor](Image%20Editor "image editor") . You can select line styles, colors for lines and background and font settings for text inside shapes.
 
 

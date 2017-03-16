@@ -1,3 +1,5 @@
+# Step-by-step Guides
+
 Step-by-step guides allow you to document procedures that users have to follow to accomplish certain task. Each guide consists of steps. You can add as many steps as you want, but it's a good idea to limit yourself to 10-15. Each step has:
 
 

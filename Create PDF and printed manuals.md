@@ -1,3 +1,5 @@
+## Create PDF and printed manuals
+
 1\. Select "PDF/RTF/Print templates"
 
 ![createpdf.png] (images/createpdf.png)

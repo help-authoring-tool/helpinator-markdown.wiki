@@ -1,3 +1,5 @@
+# Images
+
 There are two ways to use images in Helpinator:
 
 

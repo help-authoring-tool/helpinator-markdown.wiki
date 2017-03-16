@@ -1,3 +1,5 @@
+## Create CHM help file
+
 1\. Install HTMLHELP.EXE
 
 ![createchm5.png] (images/createchm5.png)

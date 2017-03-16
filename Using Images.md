@@ -1,3 +1,5 @@
+## Using Images
+
 You can use images in one of the following ways:
 
 

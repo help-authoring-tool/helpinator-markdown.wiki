@@ -1,3 +1,5 @@
+## Managing Images
+
 Image Library UI has a toolbar with commands and tree list of images, organized into categories.
 
 

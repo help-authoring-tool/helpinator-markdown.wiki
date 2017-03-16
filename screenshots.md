@@ -1,3 +1,5 @@
+## Screenshots
+
 "Screenshots" tool allows you to capture screenshots, store them to the project's image library, create new topics and guides with captured images and more.
 
 

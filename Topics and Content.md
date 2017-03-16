@@ -1,3 +1,5 @@
+# Topics and Content
+
 Topics are the basis of your help project. Topics may contain formatted text, tables, images, code and text snippets, step-by-step guides. Topics have language-specific title, project-wide unique ID, context ID to connect to your app and a list of assigned keywords.
 
 

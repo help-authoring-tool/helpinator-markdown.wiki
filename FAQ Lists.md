@@ -1,3 +1,5 @@
+# FAQ Lists
+
 Helpinator allows you to create and embed Frequently Asked Questions (FAQ) lists. Of course you can create FAQs with a regular topic editor, but it is not fully convenient and large FAQs are hard to manage this way. Helpinator has a specialised editor for FAQs and also renders FAQs as collapsible sections in case of HTML-compatible formats. See  [sample FAQ page](Sample%20FAQ "sample FAQ page")  for example or check out a  [step-by-step guide](Create%20a%20FAQ "step-by-step guide")  on how to create FAQs using Helpinator.
 
 

@@ -1,3 +1,5 @@
+## Capture screenshots
+
 1\. Select "Screenshots" node
 
 ![capturescreenshots.png] (images/capturescreenshots.png)

@@ -1,3 +1,5 @@
+### Understanding Profiles
+
 "Knowledge Base" generator settings are organised into "profiles". Profile allows you to set unique KB structure that may not match structure of your project. 
 
 Helpinator project is based around topic tree with unlimited levels, KB structure has 2 layers max: Categories and Articles. Helpinator allows 2 modes for structure transformation:

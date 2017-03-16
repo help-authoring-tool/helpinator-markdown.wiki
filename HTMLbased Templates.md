@@ -1,3 +1,5 @@
+## HTML-based Templates
+
 Each CHM/WebHelp template consists of two file groups:
 
 

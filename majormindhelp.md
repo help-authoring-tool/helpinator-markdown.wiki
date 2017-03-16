@@ -1,3 +1,5 @@
+## MajorMindHelp
+
 MajorMindHelp is our experimental help system for Delphi applications. For example, Helpinator itself uses MajorMindHelp (click F1 to see it).
 
 

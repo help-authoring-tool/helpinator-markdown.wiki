@@ -1,3 +1,5 @@
+# Manage Glossary
+
 Helpinator allows you to create, manage and reference Glossary of terms specific to your project. 
 
 

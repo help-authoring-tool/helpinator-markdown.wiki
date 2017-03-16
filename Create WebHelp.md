@@ -1,3 +1,5 @@
+## Create WebHelp
+
 1\. Select "HTML-based templates"
 
 ![en-createwebhelp.png] (images/en-createwebhelp.png)

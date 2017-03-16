@@ -1,3 +1,5 @@
+## Cloned Images
+
 Helpinator’s “Image Library” allows you to create “cloned” images. What are they?
 
 Let’s say you have a big complicated tool bar in your application. You need to explain your users how to work with it, what buttons trigger specific actions, all grouped by specific tasks… This probably will require a lot of copies of the toolbar image, each one with it’s own callouts, arrows and text boxes, but all with the same background – application toolbar.

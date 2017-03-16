@@ -1,3 +1,5 @@
+## WebHelp 2
+
 WebHelp 2 is a major overhaul of Classic WebHelp with the following aims:
 
 

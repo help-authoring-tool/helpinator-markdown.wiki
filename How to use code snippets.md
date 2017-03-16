@@ -1,3 +1,5 @@
+## How to use code snippets
+
 1\. Click toolbar button
 
 ![usesnippet1.png] (images/usesnippet1.png)

@@ -1,3 +1,5 @@
+# Templates
+
 Helpinator has template engine that uses layout templates for all supported formats when producing help files and documentation. Generally layout templates are divided into two groups:
 
 

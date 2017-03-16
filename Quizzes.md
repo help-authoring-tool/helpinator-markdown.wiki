@@ -1,3 +1,5 @@
+# Quizzes
+
 Quizzes in Helpinator are an easy way for your customers to check themselves for what they have learned from your documentation. They are not intended to be used as a teacher control measure.
 
 

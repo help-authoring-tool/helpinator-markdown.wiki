@@ -1,3 +1,5 @@
+### How to Change Style of the Left Pane
+
 WebHelp is based on JQueryUI so you can use it's styles to change style of WebHelp template. Take a look at "Additional Files" section of default template. There you can see jqueryui.zip file. This file contains all required style data. The following steps show how to create your own:
 
 

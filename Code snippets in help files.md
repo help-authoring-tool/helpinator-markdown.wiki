@@ -1,3 +1,5 @@
+## Code snippets in help files
+
 This is how a code snippet looks in CHM help file and WebHelp:
 
 

@@ -1,3 +1,5 @@
+## Image Editor
+
 Helpinator has built-in image editor that allows you to add arrows, boxes with text and other useful content to images in the project's image library.
 
 

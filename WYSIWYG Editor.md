@@ -1,3 +1,5 @@
+## WYSIWYG Editor
+
 Text authoring UI of Helpinator is similar to any other text processor. It has common text formatting toolbars, as well as Helpinator-specific object insertion commands, like "insert code snippet" and other. It also allows you to apply named text and paragraph styles to  selected text.
 
 

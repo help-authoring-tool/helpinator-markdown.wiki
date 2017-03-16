@@ -1,3 +1,5 @@
+## HelpGUI
+
 HelpGUI is a lightweight help system for small Java applications. It has no keyword lookup or built-in search, but the best part is that it is small.
 
 

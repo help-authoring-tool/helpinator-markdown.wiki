@@ -1,3 +1,5 @@
+# About
+
 Helpinator is a  **help authoring tool**  for teams and individuals who document their software project themselves. It's relatively inexpensive and not as bloated as big tech writing packages.
 
 

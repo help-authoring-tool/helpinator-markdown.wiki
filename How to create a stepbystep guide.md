@@ -1,3 +1,5 @@
+## How to create a step-by-step guide
+
 1\. Prepare images
 
 ![imagelibtools.png] (images/imagelibtools.png)

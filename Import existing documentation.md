@@ -1,3 +1,5 @@
+## Import existing documentation
+
 1\. Run "Convert to Helpinator 3 Project"
 
 ![import.png] (images/import.png)

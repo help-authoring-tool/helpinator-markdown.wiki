@@ -1,3 +1,5 @@
+# Getting Started
+
 This topic will help you to make quick start and learn basics of Helpinator in under a few minutes.
 
 

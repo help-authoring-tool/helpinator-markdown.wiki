@@ -1,3 +1,5 @@
+## How to use guides in topics
+
 There's "Insert step-by-step guide" button on the topic editor toolbar.
 
 

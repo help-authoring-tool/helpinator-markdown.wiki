@@ -1,3 +1,5 @@
+## PDF/RTF/Print Templates
+
 PDF/RTF/Print templates are generally RTF files with several reserved pages:
 
 

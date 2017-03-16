@@ -1,3 +1,5 @@
+## Table Styles
+
 Table styles allow you to keep the same table formatting in all topics.
 
 

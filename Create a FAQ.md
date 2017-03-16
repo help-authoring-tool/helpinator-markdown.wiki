@@ -1,3 +1,5 @@
+## Create a FAQ
+
 1\. Select "FAQ" node
 
 ![createfaq1.png] (images/createfaq1.png)

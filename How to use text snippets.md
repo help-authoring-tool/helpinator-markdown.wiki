@@ -1,3 +1,5 @@
+## How to use text snippets
+
 In this example we use "warning" box created in previous topic:
 
 

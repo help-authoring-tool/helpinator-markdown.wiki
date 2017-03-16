@@ -1,3 +1,5 @@
+## Sample FAQ
+
 
 About Helpinator
 

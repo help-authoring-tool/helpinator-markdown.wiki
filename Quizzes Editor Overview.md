@@ -1,3 +1,5 @@
+## Quizzes Editor Overview
+
 To activate Quiz Editor first select "Quizzes"  node in the project tree view. If it is not visible, then click "Quizzes" button on the project tree filter toolbar:
 
 

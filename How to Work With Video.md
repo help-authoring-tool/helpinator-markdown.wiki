@@ -1,3 +1,5 @@
+# How to Work With Video
+
 From version 3.11 Helpinator allows you to embed video into topics. You can embed videos from video service providers like YouTube, Vimeo, DailyMotion or from local video files.
 
 

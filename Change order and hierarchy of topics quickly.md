@@ -1,3 +1,5 @@
+## Change order and hierarchy of topics quickly
+
 Version 3.11.3 introduces new feature called “Advanced rearrange”. It allows to quickly change order, titles and hierarchy of multiple topics at once. Normally Helpinator allows to change order of topics and their position in the topic tree by dragging and dropping topics in the topic manager. It is good for a topic or two but is very uncomfortable and time-consuming when you need to change places of several topics in a large project (say, after mass-importing html/rtf files).
 
 To activate this feature select “Topics” node and click the button shown on the image below.

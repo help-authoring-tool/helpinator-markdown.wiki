@@ -1,3 +1,5 @@
+## Project Structure
+
 The picture below shows Helpinator project structure.
 
 

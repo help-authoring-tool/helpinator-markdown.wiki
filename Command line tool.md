@@ -1,3 +1,5 @@
+## Command line tool
+
 Helpinator comes with command-line compiler  **chelpinator.exe**  that you can use in batch files.
 
 It has the following parameters:

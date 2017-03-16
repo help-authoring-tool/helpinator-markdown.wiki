@@ -1,3 +1,5 @@
+# Localizing help files
+
 Helpinator allows you to create multi-lingual help projects. You can store all languages in one project file, preserving project structure and topic context IDs across all supported languages. Thus you don't need to manage separate help projects for all UI languages supported.
 
 

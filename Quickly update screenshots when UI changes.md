@@ -1,3 +1,5 @@
+## Quickly update screenshots when UI changes
+
 Helpinator has three main features that help you to update screenshots quickly:
 
 

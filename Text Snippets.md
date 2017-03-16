@@ -1,3 +1,5 @@
+# Text Snippets
+
 Text snippets are named reusable blocks of formatted text that you can create once and use in many topics. They are especially useful in creating/managing different kinds of sidebars in your topics.
 
 

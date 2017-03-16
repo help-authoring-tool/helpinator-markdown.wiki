@@ -1,3 +1,5 @@
+## Add annotations to screenshots
+
 You can add callouts and annotations to the images stored in the image library. Select an image and click "Tools->Activate shape editor".
 
 

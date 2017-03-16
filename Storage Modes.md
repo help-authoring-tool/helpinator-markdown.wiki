@@ -1,3 +1,5 @@
+## Storage Modes
+
 Helpinator has two storage modes:
 
 1. Single-file mode. Everything is in one zip-compatible project file with .hpz extension. Good if you don't use VCS system or want to deal with one file.
