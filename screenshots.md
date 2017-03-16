@@ -1,35 +1,21 @@
 "Screenshots" tool allows you to capture screenshots, store them to the project's image library, create new topics and guides with captured images and more.
 
 
-
-
 At the top of the window there are hotkey selector and start/stop button to start capture process.
-
-
 
 
 Below is the settings tab set.
 
-
 "General" tab allows you to select whether you want to capture new image and put it into specific category or recapture existing image.
 
 
-
-
-![](images/screenshots.png "")
-
-
-
+![screenshots.png](images/screenshots.png "screenshots.png")
 
 
 
 "Create topics and guides" tab allows you to create content elements when a new screenshot is captured.
 
-
 You can:
-
-
-
 
 
 Create new topic containing captured image
@@ -38,22 +24,13 @@ Create a new step-by-step guide. The new guide will be created on the first capt
 Append to Guide - newly captured images will be added as new steps to existing guide.
 
 
-
-
-![](images/screenshots1.png "")
-
-
-
+![screenshots1.png](images/screenshots1.png "screenshots1.png")
 
 
 
 "Region and background" tab allows you to select what you want to capture.
 
-
 You can:
-
-
-
 
 
 Capture active window only
@@ -64,13 +41,7 @@ Capture background - allows to capture rectangular area surrounding current capt
 
 
 
-
-
-
-![](images/screenshots2.png "")
-
-
-
+![screenshots2.png](images/screenshots2.png "screenshots2.png")
 
 
 

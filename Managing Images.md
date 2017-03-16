@@ -2,20 +2,11 @@ Image Library UI has a toolbar with commands and tree list of images, organized 
 
 
 
-
-
-
-![](images/images.png "")
-
-
-
+![images.png](images/images.png "images.png")
 
 
 
 Toolbar has the following commands:
-
-
-
 
 
 Add Image from file
@@ -28,47 +19,28 @@ New blank image
 New cloned image
 
 
-
-
 Add Image from file opens up separate dialog:
 
 
-
-
-![](images/addimagefromfile.png "")
-
-
-
+![addimagefromfile.png](images/addimagefromfile.png "addimagefromfile.png")
 
 
 
 "Resize selected images" command allows you to resize images that have width in pixels more than selected value. This is useful when you have captured a bunch of screenshots that do not fit browser or PDF page width.
 
 
-
-
-![](images/resizeimages.png "")
-
-
-
+![resizeimages.png](images/resizeimages.png "resizeimages.png")
 
 
 
 "New blank image" allows you to create an image with user defined size and filled with selected color. Using it and annotations you can create diagrams like this:
 
 
+![projectstruct.png](images/projectstruct.png "projectstruct.png")
 
 
-![](images/projectstruct.png "")
-
-
-
-
-![](images/newblankimage.png "")
+![newblankimage.png](images/newblankimage.png "newblankimage.png")
 
 
 
-
-
-
-"Cloned" images are explained in detail in this topic:  ["Cloned Images"](Cloned Images ""Cloned Images"")
+"Cloned" images are explained in detail in this topic:  ["Cloned Images"](Cloned%20Images ""Cloned Images"")

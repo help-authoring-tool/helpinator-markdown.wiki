@@ -1,8 +1,6 @@
 Currently Helpinator supports the following output formats:
 
-
 Single Page HTML
-
 
 
 CHM (Microsoft HTML Help)

@@ -1,12 +1,7 @@
 
 
 
+![textstyle.png](images/textstyle.png "textstyle.png")
 
 
-
-![](images/textstyle.png "")
-
-
-
-
-![](images/styles1.png "")
+![styles1.png](images/styles1.png "styles1.png")

@@ -1,8 +1,6 @@
 XML Import/Export allows you to communicate with translation services and software. In general the procedure is as follows:
 
-
 Import translated XML back using "Main Menu->File->Import XML". Select "German" as destination language and a folder where XML files are located.
-
 
 
 Say you have a one-language project with "English" default language.

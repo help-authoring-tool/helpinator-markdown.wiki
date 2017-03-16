@@ -1,13 +1,7 @@
 Reports allow you to get summary information about your project and save/print it.
 
 
-
-
 Currently Helpinator has the following predefined reports:
-
-
-
-
 
 
 
@@ -18,11 +12,7 @@ Currently Helpinator has the following predefined reports:
 **Topic structure** . Prints topic tree.
 
 
+![reports.png](images/reports.png "reports.png")
 
 
-![](images/reports.png "")
-
-
-
-
-![](images/reports1.png "")
+![reports1.png](images/reports1.png "reports1.png")

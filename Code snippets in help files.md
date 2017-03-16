@@ -1,16 +1,10 @@
 This is how a code snippet looks in CHM help file and WebHelp:
 
 
-
-
-![](images/snipchm.png "")
-
-
+![snipchm.png](images/snipchm.png "snipchm.png")
 
 
 And in PDF/RTF/Printed Manuals:
 
 
-
-
-![](images/snippdf.png "")
+![snippdf.png](images/snippdf.png "snippdf.png")

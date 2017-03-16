@@ -1,10 +1,6 @@
 This tool allows you to find broken links in all topics of the project automatically. It shows a report grid with link details and a name of the topic where the broken link was found.
 
-
 You can edit links right in the grid and then click "Fix links". For each link you can select to:
-
-
-
 
 
 Replace broken link with a new URL
@@ -12,6 +8,4 @@ Remove link
 Skip this item during next check.
 
 
-
-
-![](images/checklinks.png "")
+![checklinks.png](images/checklinks.png "checklinks.png")

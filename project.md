@@ -1,11 +1,7 @@
 Project options define global project-wide settings.
 
 
-
-
-![](images/projectoptions.png "")
-
-
+![projectoptions.png](images/projectoptions.png "projectoptions.png")
 
 
 
@@ -29,21 +25,13 @@ Helpinator will put sequential topic number in front of topic title when generat
 </p></td></tr></table>
 
 
-
-
 Clicking on "PDF/Print settings" opens up "PDF settings" dialog. First page "General" allows you to define special fields of PDF document.
 
 
-
-
-![](images/projectoptions1.png "")
-
-
+![projectoptions1.png](images/projectoptions1.png "projectoptions1.png")
 
 
 The second acts both for PDF and for printed manuals. Here you can define margins, orientation and paper size.
 
 
-
-
-![](images/projectoptions2.png "")
+![projectoptions2.png](images/projectoptions2.png "projectoptions2.png")

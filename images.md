@@ -1,23 +1,15 @@
 There are two ways to use images in Helpinator:
 
 
-
-
-
 Regular images, embedded into topics
 Library images, stored in the project's Image Library and referenced from one or more topics.
 
 
-
-
 The first one is similar to other Help Authoring Tools and text processors
-
 
 The second is far more efficient from the productivity point of view, since all your images are in one place and you don't need to browse through project topics to update them when something changes in your program's UI. Beside that:
 
-
 You can create "step-by-step guides" from images stores in the image library.
-
 
 
 Image Library allows you to add annotations to images, so you can make more understandable help files.

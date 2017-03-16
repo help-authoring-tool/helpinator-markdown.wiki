@@ -1,22 +1,14 @@
 Helpinator has several built-in accompanying tools to make your help authoring process less frustrating. All of them are under "Tools" node of the project tree view.
 
 
-
-
-![](images/tools.png "")
-
-
-
+![tools.png](images/tools.png "tools.png")
 
 
 
 Currently Helpinator has the following tools:
 
 
-
-
  - allows to record short animated GIFs instead of static screenshots.
-
 
 
 **Search and Replace** . Allows you to find and replace text string in all topics of your project.
