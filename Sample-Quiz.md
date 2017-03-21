@@ -7,7 +7,7 @@ What is Helpinator?
 Do you know now what is Helpinator?
 
 
-&#25CB; 1 Screenshot tool
+&9675; 1 Screenshot tool
 
 &#25CB; 2 Text Editor
 
